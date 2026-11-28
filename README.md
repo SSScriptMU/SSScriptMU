@@ -16,36 +16,28 @@
 
 ### 🛠️ Tecnologías y Herramientas
 
-#### Lenguajes de Programación
 <p align="left">
-  <img src="https://githubusercontent.com" alt="Python" width="45" height="45" />
+  <img src="./icons/PythonIcono.png" alt="Python" width="48" height="48" />
   &nbsp;&nbsp;
-  <img src="https://githubusercontent.com" alt="C++" width="45" height="45" />
+  <img src="./icons/LuaScript.png" alt="Lua" width="48" height="48" style="border-radius: 8px;" />
   &nbsp;&nbsp;
-  <img src="https://githubusercontent.com" alt="C#" width="45" height="45" />
+  <img src="./icons/c++.png" alt="C++" width="48" height="48" />
   &nbsp;&nbsp;
-  <img src="https://githubusercontent.com" alt="Lua" width="45" height="45" />
+  <img src="./icons/C#.png" alt="C#" width="48" height="48" style="border-radius: 8px;" />
+  &nbsp;&nbsp;
+  <img src="./icons/IA.png" alt="Inteligencia Artificial" width="48" height="48" style="border-radius: 8px;" />
 </p>
 
-#### Herramientas y Control de Versiones
-<p align="left">
-  <img src="https://githubusercontent.com" alt="Git" width="45" height="45" />
-  &nbsp;&nbsp;
-  <img src="https://githubusercontent.com" alt="GitHub" width="45" height="45" style="background-color: white; border-radius: 50%;" />
-  &nbsp;&nbsp;
-  <img src="https://githubusercontent.com" alt="VS Code" width="45" height="45" />
-</p>
-
-#### Especialidades
-- 🧠 **Inteligencia Artificial Generativa**
-- ✍️ **Prompt Engineering**
-- 🤖 **GitHub Copilot**
+| Categoría | Stack y Especialidades |
+| :--- | :--- |
+| **💻 Lenguajes** | `Python` • `Lua` • `C++` • `C#` |
+| **🤖 Inteligencia Artificial** | `Prompt Engineering` • `GitHub Copilot` • `IA Generativa` |
+| **🔧 Control de Versiones y Entorno** | `Git` • `GitHub` • `VS Code` |
 
 ---
 
-### 📊 Actividad en GitHub
+### 📌 Proyecto Destacado
 
-<div align="center">
-  <img src="https://vercel.app" alt="Gráfico de actividad de SSScriptMU" />
-</div>
+- **🌟 ACLUSCRIPT:** Sistema innovador creado para potenciar servidores de *MuOnline* mediante scripting personalizado en **Lua**.
+
 
