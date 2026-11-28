@@ -21,7 +21,7 @@
   &nbsp;&nbsp;
   <img src="./icons/LuaScript.png" alt="Lua" width="48" height="48" style="border-radius: 8px;" />
   &nbsp;&nbsp;
-  <img src="./icons/c++.png" alt="C++" width="48" height="48" />
+  <img src="./icons/Csharp.png" alt="C++" width="48" height="48" />
   &nbsp;&nbsp;
   <img src="./icons/C%23.png" alt="C#" width="48" height="48" style="border-radius: 8px;" />
   &nbsp;&nbsp;
