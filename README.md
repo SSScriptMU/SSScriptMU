@@ -14,14 +14,49 @@
 
 Todo comenzó en el universo de **MuOnline**, dando mis primeros pasos como **diseñador gráfico freelancer**. La curiosidad por entender cómo funcionaban los sistemas por dentro me llevó a dar el salto al código, escalando etapa por etapa:
 
+### 🧭 Mapa Interactivo de Evolución (Haz clic en los nodos o usa el zoom)
+
 ```mermaid
-timeline
-    title 🚀 Ruta de Evolución Técnica — SSScriptMU
-    Etapa 1 : 🎨 Diseño Gráfico Freelancer : Primeros pasos creando identidad visual y recursos en el ecosistema MuOnline
-    Etapa 2 : 🎮 Lua Scripting & ACLUSCRIPT : Inmersión en la programación creando lógica y sistemas personalizados para servidores
-    Etapa 3 : ⚙️ Sistemas con C++ y C# : Escalando hacia arquitecturas más robustas, rendimiento y programación orientada a objetos
-    Etapa 4 : 🤖 Era IA & Agentes : Automatizaciones inteligentes, Prompt Engineering y desarrollo asistido con IA
-    Etapa 5 (Actual) : 🐍 Python, Git & GitHub : Consolidando bases de ingeniería, GitHub Copilot y escalando por más
+flowchart TB
+    subgraph ORIGEN ["🎨 FASE 1: El Origen Creativo"]
+        A["🖌️ Diseño Gráfico Freelance<br/><i>Identidad visual y recursos</i>"] --> B["⚔️ Ecosistema MuOnline<br/><i>Curiosidad por cómo funciona el juego</i>"]
+    end
+
+    subgraph SCRIPTING ["🎮 FASE 2: Inmersión en el Código"]
+        B --> C["🌙 Lua Scripting<br/><i>Lógica de servidor y eventos</i>"]
+        C --> D{{"🌟 PROYECTO ACLUSCRIPT<br/><b>Sistema innovador para MuOnline</b>"}}
+    end
+
+    subgraph SISTEMAS ["⚙️ FASE 3: Escalando Arquitectura"]
+        D --> E["🔵 C++<br/><i>Rendimiento y bajo nivel</i>"]
+        E --> F["🟣 C#<br/><i>POO y lógica estructurada</i>"]
+    end
+
+    subgraph IA_ERA ["🤖 FASE 4: Era de la Inteligencia Artificial"]
+        F --> G["🧠 Agentes & Automatizaciones<br/><i>Flujos inteligentes y Prompt Engineering</i>"]
+        G --> H["🚀 IA como Copiloto<br/><i>Desarrollo acelerado de software</i>"]
+    end
+
+    subgraph ACTUAL ["🐍 FASE 5: Presente y Futuro (Escalando por más)"]
+        H --> I["🐍 Python<br/><i>Automatización y Backend</i>"]
+        I --> J["🐙 Git, GitHub & Copilot<br/><i>Ingeniería y buenas prácticas</i>"]
+    end
+
+    %% Enlaces clicables (abren tu perfil o repositorios al hacer clic)
+    click D "https://github.com" "Ver repositorios de SSScriptMU"
+    click J "https://github.com" "Ir al perfil principal de SSScriptMU"
+
+    %% Estilos visuales de colores neón/tecnológicos
+    style A fill:#2d1b4e,stroke:#a855f7,stroke-width:2px,color:#fff
+    style B fill:#2d1b4e,stroke:#a855f7,stroke-width:2px,color:#fff
+    style C fill:#1e3a8a,stroke:#3b82f6,stroke-width:2px,color:#fff
+    style D fill:#065f46,stroke:#10b981,stroke-width:3px,color:#fff
+    style E fill:#1e293b,stroke:#64748b,stroke-width:2px,color:#fff
+    style F fill:#312e81,stroke:#6366f1,stroke-width:2px,color:#fff
+    style G fill:#701a75,stroke:#e879f9,stroke-width:2px,color:#fff
+    style H fill:#701a75,stroke:#e879f9,stroke-width:2px,color:#fff
+    style I fill:#713f12,stroke:#eab308,stroke-width:2px,color:#fff
+    style J fill:#0f172a,stroke:#38bdf8,stroke-width:3px,color:#fff
 ```
 
 ---
