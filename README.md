@@ -23,7 +23,7 @@
   &nbsp;&nbsp;
   <img src="./icons/c++.png" alt="C++" width="48" height="48" />
   &nbsp;&nbsp;
-  <img src="./icons/C#.png" alt="C#" width="48" height="48" style="border-radius: 8px;" />
+  <img src="./icons/C%23.png" alt="C#" width="48" height="48" style="border-radius: 8px;" />
   &nbsp;&nbsp;
   <img src="./icons/IA.png" alt="Inteligencia Artificial" width="48" height="48" style="border-radius: 8px;" />
 </p>
