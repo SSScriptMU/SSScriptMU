@@ -1,43 +1,61 @@
 <div align="center">
-  <h1>¡Hola! Soy SSScriptMU 👋</h1>
-  <p><b>Desarrollador en formación | Entusiasta de la Inteligencia Artificial y Automatización</b></p>
+
+# ⚡ SSScriptMU ⚡
+### `Software & AI Automation Developer` • `Scripting Specialist`
+
 </div>
 
----
-
-### 🚀 Sobre mí
-
-- 🌱 Actualmente estoy profundizando en **Python** y **GitHub Copilot**.
-- 🤖 Exploro y aplico herramientas de **Inteligencia Artificial** y **Prompt Engineering** para optimizar flujos de trabajo y desarrollo.
-- 🎮 Tengo bases en programación de scripts y videojuegos con **Lua**, **C++** y **C#**, destacando el desarrollo de **ACLUSCRIPT** para servidores de *MuOnline*.
-- 🔧 Gestiono mis proyectos y control de versiones con **Git** y **GitHub**.
+> [!IMPORTANT]
+> **¡Hola! Soy SSScriptMU 👋** — Desarrollador en formación apasionado por la **Inteligencia Artificial**, el **Prompt Engineering** y la creación de sistemas de scripting de alto rendimiento.
 
 ---
 
-### 🛠️ Tecnologías y Herramientas
+### 🖥️ Estado del Sistema
 
-<p align="left">
-  <img src="./icons/PythonIcono.png" alt="Python" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="./icons/LuaScript.png" alt="Lua" width="48" height="48" style="border-radius: 8px;" />
-  &nbsp;&nbsp;
-  <img src="./icons/Csharp.png" alt="C++" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="./icons/C%23.png" alt="C#" width="48" height="48" style="border-radius: 8px;" />
-  &nbsp;&nbsp;
-  <img src="./icons/IA.png" alt="Inteligencia Artificial" width="48" height="48" style="border-radius: 8px;" />
-</p>
-
-| Categoría | Stack y Especialidades |
-| :--- | :--- |
-| **💻 Lenguajes** | `Python` • `Lua` • `C++` • `C#` |
-| **🤖 Inteligencia Artificial** | `Prompt Engineering` • `GitHub Copilot` • `IA Generativa` |
-| **🔧 Control de Versiones y Entorno** | `Git` • `GitHub` • `VS Code` |
+```diff
++ [STACK PRINCIPAL]: Python • Lua • C++ • C#
++ [POTENCIADO POR] : GitHub Copilot • Prompt Engineering • IA Generativa
++ [PROYECTO TOP]   : ACLUSCRIPT (Sistema innovador en Lua para MuOnline)
+! [OBJETIVO ACTUAL]: Dominar el ecosistema Python + IA y buenas prácticas en Git/GitHub
+```
 
 ---
 
-### 📌 Proyecto Destacado
+### 🧬 Mapa de Ecosistema Tecnológico
 
-- **🌟 ACLUSCRIPT:** Sistema innovador creado para potenciar servidores de *MuOnline* mediante scripting personalizado en **Lua**.
+```mermaid
+graph LR
+    IA[🤖 IA & Prompt Engineering] --> DEV((⚡ SSScriptMU))
+    PY[🐍 Python & Copilot] --> DEV
+    GAME[🎮 Lua • C++ • C#] --> DEV
+    DEV --> ACLUS[🌟 Proyecto ACLUSCRIPT]
+    DEV --> GIT[🔧 Git & GitHub]
+```
+
+---
+
+### 📂 Explorador Interactivo
+
+<details>
+<summary><b>🚀 Ver detalles de mi Proyecto Estrella: ACLUSCRIPT</b></summary>
+<br>
+
+- **Tecnología base:** Lua Scripting con integración en arquitecturas de servidores *MuOnline*.
+- **Propósito:** Optimizar, personalizar y escalar mecánicas de juego mediante código modular y limpio.
+
+</details>
+
+<details>
+<summary><b>🛠️ Ver Matriz Completa de Habilidades</b></summary>
+<br>
+
+| Categoría | Tecnologías | Enfoque |
+| :--- | :--- | :--- |
+| **Lenguajes** | `Python`, `Lua`, `C++`, `C#` | Scripting, automatización y lógica de sistemas |
+| **Inteligencia Artificial** | `Prompt Engineering`, `GitHub Copilot`, `LLMs` | Desarrollo asistido y flujos inteligentes |
+| **Control de Versiones** | `Git`, `GitHub`, `VS Code` | Flujos limpios y *Conventional Commits* |
+
+</details>
+
 
 
