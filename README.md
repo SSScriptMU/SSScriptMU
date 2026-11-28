@@ -1,21 +1,16 @@
 <div align="center">
 
-<!-- Opcional: Reemplaza este título por tu propio banner 1280x320px cuando lo diseñes -->
-# ⚡ SSScriptMU ⚡
+<h1>⚡ SSScriptMU ⚡</h1>
 
-<a href="https://git.io">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</a>
+<h3><code>AI & Automation Developer</code> • <code>Scripting Specialist</code> • <code>Creative Coder</code></h3>
 
-<br>
-
-[**`[ 01. EVOLUCIÓN INTERACTIVA ]`**](#-explora-mi-evolución-toca-cada-nodo-para-desbloquear-el-siguiente) • [**`[ 02. STACK & TECLAS 3D ]`**](#%EF%B8%8F-arsenal-tecnológico) • [**`[ 03. PROYECTO ACLUSCRIPT ]`**](#-proyecto-estrella-acluscript)
+[**`[ 01. EVOLUCIÓN INTERACTIVA ]`**](#-explora-mi-evolución-toca-cada-nodo-para-desbloquear-el-siguiente) • [**`[ 02. ARSENAL TECNOLÓGICO ]`**](#-arsenal-tecnológico) • [**`[ 03. PROYECTO ACLUSCRIPT ]`**](#-proyecto-estrella-acluscript)
 
 </div>
 
-$$
-\text{SSScriptMU} = \underbrace{\text{Diseño Gráfico}}_{\text{Visión}} + \underbrace{(\text{Lua} \to \text{C++} \to \text{C\#})}_{\text{Arquitectura}} + \underbrace{(\text{Python} \times \text{Agentes IA})}_{\text{Automatización}}
-$$
+<br>
+
+$$\text{SSScriptMU} = \underbrace{\text{Diseño Gráfico}}_{\text{Visión}} + \underbrace{(\text{Lua} \to \text{C++} \to \text{C\sharp})}_{\text{Arquitectura}} + \underbrace{(\text{Python} \times \text{Agentes IA})}_{\text{Automatización}}$$
 
 > [!IMPORTANT]
 > **¡Hola! Soy SSScriptMU 👋** — Desarrollador en constante evolución con raíces en el diseño gráfico y el ecosistema **MuOnline**. Combino criterio visual con programación e **Inteligencia Artificial** para construir automatizaciones, agentes y sistemas de scripting de alto impacto.
@@ -54,12 +49,9 @@ Me sumergí de lleno en el ecosistema de la <b>Inteligencia Artificial</b>: dise
 <summary><b>🟡 NODO 5 (ACTUAL): Ingeniería Moderna — Python, GitHub Copilot, Git & GitHub</b></summary>
 <br>
 
-![Foco Actual](https://shields.io)
-![Copilot](https://shields.io)
-
-<p>
-<b>Mentalidad actual:</b> Conectando creatividad, código y agentes de IA para construir soluciones escalables. 🚀
-</p>
+> 🎯 **Foco Actual:** <kbd><b>Python</b></kbd> <kbd><b>Agentes IA</b></kbd> <kbd><b>GitHub Copilot</b></kbd> <kbd><b>Git & GitHub</b></kbd>
+> 
+> 🚀 **Mentalidad:** Conectando creatividad, código y agentes de IA para construir soluciones escalables.
 
 </details>
 </details>
@@ -107,8 +99,7 @@ graph LR
 > [!TIP]
 > **ACLUSCRIPT** representa el punto de encuentro entre mi origen creativo en **MuOnline** y mi pasión por la programación. Es un sistema innovador desarrollado en **Lua** creado para potenciar, extender y modernizar mecánicas de servidor de forma modular y eficiente.
 
-![Estado](https://shields.io)
-![Core](https://shields.io)
+> 🟢 **Estado:** <kbd><b>Activo & En Evolución</b></kbd> • ⚙️ **Core:** <kbd><b>Lua Scripting</b></kbd> <kbd><b>Arquitectura MuOnline</b></kbd>
 
 <details>
 <summary><b>💻 Ver ejemplo de arquitectura modular en Lua (ACLUSCRIPT)</b></summary>
@@ -139,6 +130,6 @@ return AcluEvent
 ### 🤝 ¿Conectamos o colaboramos?
 *Abierto a proyectos de automatización con IA, scripting avanzado y desarrollo en Python.*
 
-[![GitHub](https://shields.io)](https://github.com)
+[**`[ 🔗 Visitar Perfil en GitHub ]`**](https://github.com)
 
 </div>
