@@ -1,9 +1,15 @@
 <div align="center">
 
+<!-- Opcional: Reemplaza este título por tu propio banner 1280x320px cuando lo diseñes -->
 # ⚡ SSScriptMU ⚡
-### `AI & Automation Developer` • `Scripting Specialist` • `Creative Coder`
 
-[**`[ 01. EVOLUCIÓN INTERACTIVA ]`**](#-explora-mi-evolución-toca-cada-nodo-para-desbloquear-el-siguiente) • [**`[ 02. STACK & TECLAS 3D ]`**](#-arsenal-tecnológico) • [**`[ 03. PROYECTO ACLUSCRIPT ]`**](#-proyecto-estrella-acluscript)
+<a href="https://git.io">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</a>
+
+<br>
+
+[**`[ 01. EVOLUCIÓN INTERACTIVA ]`**](#-explora-mi-evolución-toca-cada-nodo-para-desbloquear-el-siguiente) • [**`[ 02. STACK & TECLAS 3D ]`**](#%EF%B8%8F-arsenal-tecnológico) • [**`[ 03. PROYECTO ACLUSCRIPT ]`**](#-proyecto-estrella-acluscript)
 
 </div>
 
@@ -22,40 +28,38 @@ $$
 
 <details>
 <summary><b>🟢 NODO 1: El Origen Creativo — Diseño Gráfico & MuOnline (Toca para expandir)</b></summary>
-<br>
-<blockquote>
+<p>
 Todo comenzó en el universo de <b>MuOnline</b>, dando mis primeros pasos como <b>diseñador gráfico freelancer</b>. Crear identidades visuales y recursos gráficos despertó en mí una curiosidad imparable por entender cómo funcionaba el juego por dentro.
-</blockquote>
+</p>
 
 <details>
 <summary><b>🔵 NODO 2: El Salto al Código — Lua Scripting & ACLUSCRIPT (Toca para desbloquear)</b></summary>
-<br>
-<blockquote>
+<p>
 Esa curiosidad me llevó a escribir mis primeras líneas de código real en <b>Lua</b>. Poco a poco dominé la lógica de eventos y servidores hasta crear <b>ACLUSCRIPT</b>, un sistema innovador diseñado para potenciar servidores de <i>MuOnline</i>.
-</blockquote>
+</p>
 
 <details>
 <summary><b>🟣 NODO 3: Escalando Arquitectura — C++ y C# (Toca para desbloquear)</b></summary>
-<br>
-<blockquote>
+<p>
 Buscando mayor control, rendimiento y estructura, escalé hacia lenguajes compilados: primero explorando la potencia y el bajo nivel de <b>C++</b>, y luego la programación orientada a objetos con <b>C#</b>.
-</blockquote>
+</p>
 
 <details>
 <summary><b>🟠 NODO 4: La Revolución — Inteligencia Artificial & Agentes (Toca para desbloquear)</b></summary>
-<br>
-<blockquote>
+<p>
 Me sumergí de lleno en el ecosistema de la <b>Inteligencia Artificial</b>: diseñando <b>agentes</b>, construyendo <b>automatizaciones</b> inteligentes, dominando el <i>Prompt Engineering</i> e integrando la IA como mi copiloto diario de desarrollo.
-</blockquote>
+</p>
 
 <details>
 <summary><b>🟡 NODO 5 (ACTUAL): Ingeniería Moderna — Python, GitHub Copilot, Git & GitHub</b></summary>
 <br>
 
-```diff
-+ [FOCO ACTUAL]: Profundizando en Python, GitHub Copilot, Git y GitHub.
-+ [MENTALIDAD] : Conectando creatividad, código y agentes de IA. Escalando por más 🚀
-```
+![Foco Actual](https://shields.io)
+![Copilot](https://shields.io)
+
+<p>
+<b>Mentalidad actual:</b> Conectando creatividad, código y agentes de IA para construir soluciones escalables. 🚀
+</p>
 
 </details>
 </details>
@@ -69,7 +73,18 @@ Me sumergí de lleno en el ecosistema de la <b>Inteligencia Artificial</b>: dise
 
 > **Tecnologías y Herramientas Activas:**
 >
-> <kbd>Python</kbd> <kbd>Lua</kbd> <kbd>C++</kbd> <kbd>C#</kbd> <kbd>Agentes IA</kbd> <kbd>Automatizaciones</kbd> <kbd>Prompt Engineering</kbd> <kbd>GitHub Copilot</kbd> <kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>Diseño Gráfico</kbd>
+> <kbd><b>Python</b></kbd> <kbd><b>Lua</b></kbd> <kbd><b>C++</b></kbd> <kbd><b>C#</b></kbd> <kbd><b>Agentes IA</b></kbd> <kbd><b>Automatizaciones</b></kbd> <kbd><b>Prompt Engineering</b></kbd> <kbd><b>GitHub Copilot</b></kbd> <kbd><b>Git</b></kbd> <kbd><b>GitHub</b></kbd> <kbd><b>Diseño Gráfico</b></kbd>
+
+```mermaid
+graph LR
+    A[🎨 Visión & Diseño] --> B[⚙️ Scripting Lua / C++ / C#]
+    B --> C[🐍 Python Core]
+    C --> D[🤖 Agentes IA & Automatización]
+    style A fill:#1f2937,stroke:#58a6ff,color:#fff
+    style B fill:#1f2937,stroke:#a371f7,color:#fff
+    style C fill:#1f2937,stroke:#3fb950,color:#fff
+    style D fill:#1f2937,stroke:#f78166,color:#fff
+```
 
 <details>
 <summary><b>📊 Desplegar Matriz Detallada de Habilidades</b></summary>
@@ -92,11 +107,38 @@ Me sumergí de lleno en el ecosistema de la <b>Inteligencia Artificial</b>: dise
 > [!TIP]
 > **ACLUSCRIPT** representa el punto de encuentro entre mi origen creativo en **MuOnline** y mi pasión por la programación. Es un sistema innovador desarrollado en **Lua** creado para potenciar, extender y modernizar mecánicas de servidor de forma modular y eficiente.
 
-```diff
-+ [ESTADO]: Activo y en evolución constante
-+ [CORE]  : Lua Scripting • Arquitectura MuOnline • Escalando por más
+![Estado](https://shields.io)
+![Core](https://shields.io)
+
+<details>
+<summary><b>💻 Ver ejemplo de arquitectura modular en Lua (ACLUSCRIPT)</b></summary>
+<br>
+
+```lua
+-- Ejemplo conceptual de módulo de eventos en ACLUSCRIPT
+local AcluEvent = {
+    name = "CustomBossInvasion",
+    active = true
+}
+
+function AcluEvent:onTrigger(playerIndex)
+    if not self.active then return end
+    SendMessage(playerIndex, "[ACLUSCRIPT] ¡Evento dinámico iniciado!")
+    -- Lógica modular extensible
+end
+
+return AcluEvent
 ```
 
+</details>
 
+---
 
+<div align="center">
 
+### 🤝 ¿Conectamos o colaboramos?
+*Abierto a proyectos de automatización con IA, scripting avanzado y desarrollo en Python.*
+
+[![GitHub](https://shields.io)](https://github.com)
+
+</div>
