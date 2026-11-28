@@ -10,7 +10,7 @@
 
 <br>
 
-$$\text{SSScriptMU} = \underbrace{\text{Diseño Gráfico}}_{\text{Visión}} + \underbrace{(\text{Lua} \to \text{C++} \to \text{C\sharp})}_{\text{Arquitectura}} + \underbrace{(\text{Python} \times \text{Agentes IA})}_{\text{Automatización}}$$
+$$\text{SSScriptMU} = \underbrace{\text{Diseño Gráfico}}_{\text{Visión}} + \underbrace{(\text{Lua} \to \text{C++} \to \text{C}\sharp)}_{\text{Arquitectura}} + \underbrace{(\text{Python} \times \text{Agentes IA})}_{\text{Automatización}}$$
 
 > [!IMPORTANT]
 > **¡Hola! Soy SSScriptMU 👋** — Desarrollador en constante evolución con raíces en el diseño gráfico y el ecosistema **MuOnline**. Combino criterio visual con programación e **Inteligencia Artificial** para construir automatizaciones, agentes y sistemas de scripting de alto impacto.
