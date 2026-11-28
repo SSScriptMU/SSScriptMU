@@ -17,23 +17,26 @@
 ### 🛠️ Tecnologías y Herramientas
 
 #### Lenguajes de Programación
-![Python](https://shields.io)
-![C++](https://shields.io)
-![C#](https://shields.io)
-![Lua](https://shields.io)
+<p>
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="C++" />
+  <img src="https://shields.io" alt="C#" />
+  <img src="https://shields.io" alt="Lua" />
+</p>
 
 #### Inteligencia Artificial y Flujo de Trabajo
-![GitHub Copilot](https://shields.io)
-![Prompt Engineering](https://shields.io)
-![Artificial Intelligence](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
+<p>
+  <img src="https://shields.io" alt="GitHub Copilot" />
+  <img src="https://shields.io" alt="Prompt Engineering" />
+  <img src="https://shields.io" alt="IA" />
+  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="GitHub" />
+</p>
 
 ---
 
 ### 📊 Estadísticas de GitHub
 
 <div align="center">
-  <img height="180em" src="https://vercel.app"/>
-  <img height="180em" src="https://vercel.app"/>
+  <img src="https://demolab.com" alt="GitHub Streak" />
 </div>
