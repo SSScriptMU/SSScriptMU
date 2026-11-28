@@ -3,114 +3,99 @@
 # ⚡ SSScriptMU ⚡
 ### `AI & Automation Developer` • `Scripting Specialist` • `Creative Coder`
 
+[**`[ 01. EVOLUCIÓN INTERACTIVA ]`**](#-explora-mi-evolución-toca-cada-nodo-para-desbloquear-el-siguiente) • [**`[ 02. STACK & TECLAS 3D ]`**](#-arsenal-tecnológico) • [**`[ 03. PROYECTO ACLUSCRIPT ]`**](#-proyecto-estrella-acluscript)
+
 </div>
 
+$$
+\text{SSScriptMU} = \underbrace{\text{Diseño Gráfico}}_{\text{Visión}} + \underbrace{(\text{Lua} \to \text{C++} \to \text{C\#})}_{\text{Arquitectura}} + \underbrace{(\text{Python} \times \text{Agentes IA})}_{\text{Automatización}}
+$$
+
 > [!IMPORTANT]
-> **¡Hola! Soy SSScriptMU 👋** — Desarrollador en constante evolución con raíces en el diseño visual y el desarrollo para servidores de **MuOnline**. Combino mi ojo estético con **Python**, **Lua**, **C++**, **C#** e **Inteligencia Artificial** para construir automatizaciones, agentes y sistemas de alto rendimiento.
+> **¡Hola! Soy SSScriptMU 👋** — Desarrollador en constante evolución con raíces en el diseño gráfico y el ecosistema **MuOnline**. Combino criterio visual con programación e **Inteligencia Artificial** para construir automatizaciones, agentes y sistemas de scripting de alto impacto.
 
 ---
 
-### 🧭 Mi Evolución en el Código (Historia y Trayectoria)
+### 🧬 Explora mi Evolución (Toca cada nodo para desbloquear el siguiente)
 
-Todo comenzó en el universo de **MuOnline**, dando mis primeros pasos como **diseñador gráfico freelancer**. La curiosidad por entender cómo funcionaban los sistemas por dentro me llevó a dar el salto al código, escalando etapa por etapa:
+> Haz clic en el **Nodo 1** para iniciar el recorrido progresivo de mi trayectoria:
 
-### 🧭 Mapa Interactivo de Evolución (Haz clic en los nodos o usa el zoom)
+<details>
+<summary><b>🟢 NODO 1: El Origen Creativo — Diseño Gráfico & MuOnline (Toca para expandir)</b></summary>
+<br>
+<blockquote>
+Todo comenzó en el universo de <b>MuOnline</b>, dando mis primeros pasos como <b>diseñador gráfico freelancer</b>. Crear identidades visuales y recursos gráficos despertó en mí una curiosidad imparable por entender cómo funcionaba el juego por dentro.
+</blockquote>
 
-```mermaid
-flowchart TB
-    subgraph ORIGEN ["🎨 FASE 1: El Origen Creativo"]
-        A["🖌️ Diseño Gráfico Freelance<br/><i>Identidad visual y recursos</i>"] --> B["⚔️ Ecosistema MuOnline<br/><i>Curiosidad por cómo funciona el juego</i>"]
-    end
+<details>
+<summary><b>🔵 NODO 2: El Salto al Código — Lua Scripting & ACLUSCRIPT (Toca para desbloquear)</b></summary>
+<br>
+<blockquote>
+Esa curiosidad me llevó a escribir mis primeras líneas de código real en <b>Lua</b>. Poco a poco dominé la lógica de eventos y servidores hasta crear <b>ACLUSCRIPT</b>, un sistema innovador diseñado para potenciar servidores de <i>MuOnline</i>.
+</blockquote>
 
-    subgraph SCRIPTING ["🎮 FASE 2: Inmersión en el Código"]
-        B --> C["🌙 Lua Scripting<br/><i>Lógica de servidor y eventos</i>"]
-        C --> D{{"🌟 PROYECTO ACLUSCRIPT<br/><b>Sistema innovador para MuOnline</b>"}}
-    end
+<details>
+<summary><b>🟣 NODO 3: Escalando Arquitectura — C++ y C# (Toca para desbloquear)</b></summary>
+<br>
+<blockquote>
+Buscando mayor control, rendimiento y estructura, escalé hacia lenguajes compilados: primero explorando la potencia y el bajo nivel de <b>C++</b>, y luego la programación orientada a objetos con <b>C#</b>.
+</blockquote>
 
-    subgraph SISTEMAS ["⚙️ FASE 3: Escalando Arquitectura"]
-        D --> E["🔵 C++<br/><i>Rendimiento y bajo nivel</i>"]
-        E --> F["🟣 C#<br/><i>POO y lógica estructurada</i>"]
-    end
+<details>
+<summary><b>🟠 NODO 4: La Revolución — Inteligencia Artificial & Agentes (Toca para desbloquear)</b></summary>
+<br>
+<blockquote>
+Me sumergí de lleno en el ecosistema de la <b>Inteligencia Artificial</b>: diseñando <b>agentes</b>, construyendo <b>automatizaciones</b> inteligentes, dominando el <i>Prompt Engineering</i> e integrando la IA como mi copiloto diario de desarrollo.
+</blockquote>
 
-    subgraph IA_ERA ["🤖 FASE 4: Era de la Inteligencia Artificial"]
-        F --> G["🧠 Agentes & Automatizaciones<br/><i>Flujos inteligentes y Prompt Engineering</i>"]
-        G --> H["🚀 IA como Copiloto<br/><i>Desarrollo acelerado de software</i>"]
-    end
-
-    subgraph ACTUAL ["🐍 FASE 5: Presente y Futuro (Escalando por más)"]
-        H --> I["🐍 Python<br/><i>Automatización y Backend</i>"]
-        I --> J["🐙 Git, GitHub & Copilot<br/><i>Ingeniería y buenas prácticas</i>"]
-    end
-
-    %% Enlaces clicables (abren tu perfil o repositorios al hacer clic)
-    click D "https://github.com" "Ver repositorios de SSScriptMU"
-    click J "https://github.com" "Ir al perfil principal de SSScriptMU"
-
-    %% Estilos visuales de colores neón/tecnológicos
-    style A fill:#2d1b4e,stroke:#a855f7,stroke-width:2px,color:#fff
-    style B fill:#2d1b4e,stroke:#a855f7,stroke-width:2px,color:#fff
-    style C fill:#1e3a8a,stroke:#3b82f6,stroke-width:2px,color:#fff
-    style D fill:#065f46,stroke:#10b981,stroke-width:3px,color:#fff
-    style E fill:#1e293b,stroke:#64748b,stroke-width:2px,color:#fff
-    style F fill:#312e81,stroke:#6366f1,stroke-width:2px,color:#fff
-    style G fill:#701a75,stroke:#e879f9,stroke-width:2px,color:#fff
-    style H fill:#701a75,stroke:#e879f9,stroke-width:2px,color:#fff
-    style I fill:#713f12,stroke:#eab308,stroke-width:2px,color:#fff
-    style J fill:#0f172a,stroke:#38bdf8,stroke-width:3px,color:#fff
-```
-
----
-
-### 🖥️ Estado del Sistema (`ssscriptmu.config`)
+<details>
+<summary><b>🟡 NODO 5 (ACTUAL): Ingeniería Moderna — Python, GitHub Copilot, Git & GitHub</b></summary>
+<br>
 
 ```diff
-+ [ORIGEN]         : Diseño Gráfico Freelance -> MuOnline -> Ingeniería de Software
-+ [STACK LENGUAJES]: Python (Activo) • Lua (Avanzado/Aplicado) • C++ • C#
-+ [ECOSISTEMA IA]  : Agentes de IA • Automatizaciones • Prompt Engineering • GitHub Copilot
-+ [PROYECTO TOP]   : ACLUSCRIPT (Sistema innovador en Lua para servidores MuOnline)
-! [FLUJO DE TRABAJO]: Git • GitHub • Conventional Commits • Escalando por más 🚀
++ [FOCO ACTUAL]: Profundizando en Python, GitHub Copilot, Git y GitHub.
++ [MENTALIDAD] : Conectando creatividad, código y agentes de IA. Escalando por más 🚀
 ```
 
+</details>
+</details>
+</details>
+</details>
+</details>
+
 ---
 
-### 📂 Explorador Interactivo de Habilidades y Proyectos
+### ⌨️ Arsenal Tecnológico
 
-<details open>
-<summary><b>🌟 Proyecto Estrella: ACLUSCRIPT (MuOnline)</b></summary>
-<br>
-
-- **El puente entre el diseño y el código:** Nacido de mi experiencia en el ecosistema *MuOnline*, **ACLUSCRIPT** es un sistema innovador desarrollado en **Lua** para potenciar, personalizar y modernizar mecánicas de servidor.
-- **Impacto:** Permite extender funcionalidades del juego de forma modular, limpia y escalable.
-
-</details>
+> **Tecnologías y Herramientas Activas:**
+>
+> <kbd>Python</kbd> <kbd>Lua</kbd> <kbd>C++</kbd> <kbd>C#</kbd> <kbd>Agentes IA</kbd> <kbd>Automatizaciones</kbd> <kbd>Prompt Engineering</kbd> <kbd>GitHub Copilot</kbd> <kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>Diseño Gráfico</kbd>
 
 <details>
-<summary><b>🤖 Inteligencia Artificial, Agentes y Automatización</b></summary>
+<summary><b>📊 Desplegar Matriz Detallada de Habilidades</b></summary>
 <br>
 
-- **Desarrollo asistido por IA:** Uso estratégico de **GitHub Copilot** y modelos de lenguaje como copilotos de programación para acelerar prototipos y depuración.
-- **Agentes y Automatizaciones:** Diseño de flujos automatizados y *Prompt Engineering* orientado a resolver problemas reales y optimizar tareas repetitivas.
-
-</details>
-
-<details>
-<summary><b>🛠️ Matriz Técnica Completa</b></summary>
-<br>
-
-| Etapa / Dominio | Tecnologías | Aplicación y Enfoque |
+| Dominio | Stack Tecnológico | Aplicación y Enfoque |
 | :--- | :--- | :--- |
-| **🐍 Desarrollo Principal** | `Python` | Automatización, scripts inteligentes y crecimiento continuo |
-| **🎮 Scripting & Backend Gaming** | `Lua` • `C++` • `C#` | Desarrollo de **ACLUSCRIPT**, lógica de sistemas y arquitectura *MuOnline* |
-| **🤖 Inteligencia Artificial** | `Agentes IA` • `Prompt Engineering` • `GitHub Copilot` | Orquestación de tareas, flujos inteligentes y código asistido |
-| **🔧 Control de Versiones** | `Git` • `GitHub` | Gestión profesional de repositorios y buenas prácticas |
-| **🎨 Base Creativa** | `Diseño Gráfico` | Criterio visual, UI/UX y atención al detalle en cada proyecto |
+| **🐍 Desarrollo Principal** | `Python` | Automatización, scripts inteligentes y desarrollo backend |
+| **🎮 Scripting & Sistemas** | `Lua` • `C++` • `C#` | Desarrollo de **ACLUSCRIPT**, lógica de servidores *MuOnline* y bases de sistemas |
+| **🤖 Inteligencia Artificial** | `Agentes IA` • `Prompt Engineering` • `GitHub Copilot` | Orquestación de tareas, flujos automatizados y desarrollo asistido |
+| **🔧 Control de Versiones** | `Git` • `GitHub` | Gestión profesional de repositorios y buenas prácticas (*Conventional Commits*) |
+| **🎨 Base Creativa** | `Diseño Gráfico Freelance` | Criterio estético, estructura visual y atención al detalle |
 
 </details>
 
 ---
+
+### 🌟 Proyecto Estrella: ACLUSCRIPT
 
 > [!TIP]
-> **💡 Filosofía de trabajo:** *"Haber empezado en el diseño gráfico me enseñó cómo deben verse las cosas; escalar de Lua a C++, C#, Python y la Inteligencia Artificial me enseñó cómo hacer que funcionen de forma extraordinaria."* — **Siempre escalando por más.**
+> **ACLUSCRIPT** representa el punto de encuentro entre mi origen creativo en **MuOnline** y mi pasión por la programación. Es un sistema innovador desarrollado en **Lua** creado para potenciar, extender y modernizar mecánicas de servidor de forma modular y eficiente.
+
+```diff
++ [ESTADO]: Activo y en evolución constante
++ [CORE]  : Lua Scripting • Arquitectura MuOnline • Escalando por más
+```
 
 
 
