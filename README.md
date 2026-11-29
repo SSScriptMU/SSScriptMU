@@ -60,6 +60,32 @@ Me sumergí de lleno en el ecosistema de la <b>Inteligencia Artificial</b>: dise
 </details>
 
 ---
+### :Zap: Actividad Reciente
+<!-- START_SECTION: Activity -->
+
+name: Update README
+
+on:
+  schedule:
+    - cron: '0 */12 * * *'   # cada 12 horas (minuto 0)
+  workflow_dispatch:         # permite ejecutarlo manualmente con "Run workflow"
+
+permissions:
+  contents: write            # necesario para que la acción pueda guardar cambios en tu README
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: Update Profile README
+
+steps:
+- uses: actions/checkout@v4
+
+    - uses: Readme-Workflows/recent-activity@v2.4.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+<!-- END_SECTION: Activity -->
 
 ### ⌨️ Arsenal Tecnológico
 
@@ -128,7 +154,7 @@ return AcluEvent
 <div align="center">
 
 ### 🤝 ¿Conectamos o colaboramos?
-*Abierto a proyectos de automatización con IA, scripting avanzado y desarrollo en Python.*
+*Abierto a proyectos: sistemas de automatización con IA, scripting avanzado y desarrollo en Python.*
 
 [**`[ 🔗 Visitar Perfil en GitHub ]`**](https://github.com)
 
