@@ -1,0 +1,55 @@
+# ==============================================================================
+# WORKFLOW DE GITHUB ACTIONS: ACTUALIZACION AUTOMATICA DEL PERFIL (README)
+# ==============================================================================
+
+# 1. NOMBRE DEL WORKFLOW
+# Es el titulo que veras en la lista de la pestana "Actions" de tu repositorio.
+name: Update README
+
+# 2. DISPARADORES (TRIGGERS) - Cuando se ejecuta este codigo
+on:
+  # Ejecucion automatica programada mediante expresion CRON (en horario UTC):
+  # Formato de 5 campos: 'minuto | hora | dia_del_mes | mes | dia_de_la_semana'
+  schedule:
+    - cron: '0 */12 * * *'   # Se ejecuta en el minuto 0, cada 12 horas, todos los dias.
+
+  # Ejecucion manual:
+  # Habilita el boton "Run workflow" en GitHub para lanzarlo cuando tu quieras.
+  workflow_dispatch:
+
+# 3. PERMISOS DE SEGURIDAD
+# Define que puede hacer el robot (GITHUB_TOKEN) dentro de tu repositorio.
+permissions:
+  contents: write            # Permite leer el repositorio y guardar el README actualizado.
+
+# 4. TRABAJOS (JOBS) - Que tareas se van a realizar
+jobs:
+  # Identificador interno del trabajo (puedes llamarlo 'build', 'update', etc.)
+  build:
+    # Sistema operativo virtual (Runner) donde GitHub ejecutara las tareas:
+    runs-on: ubuntu-latest
+    # Nombre descriptivo que aparece en el registro (log) mientras corre el proceso:
+    name: Update Profile README
+
+    # 5. PASOS (STEPS) - Secuencia de acciones que ocurren dentro de Ubuntu
+    steps:
+      # PASO 1: Descargar tu repositorio
+      # Clona tus archivos (incluido el README.md) dentro del servidor virtual de Ubuntu
+      # para que la siguiente accion pueda leerlo y editarlo.
+      - name: Clonar el repositorio
+        uses: actions/checkout@v4
+
+      # PASO 2: Ejecutar la accion de actividad reciente
+      # REQUISITO INDISPENSABLE EN TU README.md:
+      # Para que el robot sepa donde escribir, tu archivo README.md debe tener
+      # estas dos etiquetas exactas (una debajo de la otra):
+      #   <!--START_SECTION:activity-->
+      #   <!--END_SECTION:activity-->
+      #
+      # Funcionamiento: Busca esas etiquetas, consulta tu historial publico
+      # en GitHub y guarda la lista actualizada haciendo un commit automatico.
+      - name: Actualizar seccion de actividad reciente
+        uses: Readme-Workflows/recent-activity@v2.4.1
+        env:
+          # Token automatico y seguro que genera GitHub para autenticarse sin usar tu contrasena:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
