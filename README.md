@@ -60,9 +60,9 @@ Me sumergí de lleno en el ecosistema de la <b>Inteligencia Artificial</b>: dise
 </details>
 
 ---
-### :Zap: Actividad Reciente
-<!-- START_SECTION: Activity -->
-<!-- END_SECTION: Activity -->
+### :zap: Recent Activity
+<!--RECENT_ACTIVITY:start-->
+<!--RECENT_ACTIVITY:end-->
 
 ### ⌨️ Arsenal Tecnológico
 
