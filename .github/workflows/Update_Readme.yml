@@ -43,8 +43,9 @@ jobs:
       # REQUISITO INDISPENSABLE EN TU README.md:
       # Para que el robot sepa donde escribir, tu archivo README.md debe tener
       # estas dos etiquetas exactas (una debajo de la otra):
-      #   <!--START_SECTION:activity-->
-      #   <!--END_SECTION:activity-->
+      #    ### :zap: Recent Activity
+      #   <!--RECENT_ACTIVITY:start-->
+      #   <!--RECENT_ACTIVITY:end-->
       #
       # Funcionamiento: Busca esas etiquetas, consulta tu historial publico
       # en GitHub y guarda la lista actualizada haciendo un commit automatico.
