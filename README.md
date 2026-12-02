@@ -62,11 +62,11 @@ Me sumergí de lleno en el ecosistema de la <b>Inteligencia Artificial</b>: dise
 ---
 ### :zap: Recent Activity
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [SSScriptMU/SSScriptMU.github.io](https://github.com/SSScriptMU/SSScriptMU.github.io)<br>
-2. ⬆️ Pushed undefined commit(s) to [SSScriptMU/SSScriptMU.github.io](https://github.com/SSScriptMU/SSScriptMU.github.io)<br>
-3. ⬆️ Pushed undefined commit(s) to [SSScriptMU/SSScriptMU.github.io](https://github.com/SSScriptMU/SSScriptMU.github.io)<br>
-4. ⬆️ Pushed undefined commit(s) to [SSScriptMU/SSScriptMU.github.io](https://github.com/SSScriptMU/SSScriptMU.github.io)<br>
-5. ⬆️ Pushed undefined commit(s) to [SSScriptMU/SSScriptMU.github.io](https://github.com/SSScriptMU/SSScriptMU.github.io)<br>
+1. ⬆️ Pushed undefined commit(s) to [SSScriptMU/ReleasesRepositorio](https://github.com/SSScriptMU/ReleasesRepositorio)<br>
+2. ⬆️ Pushed undefined commit(s) to [SSScriptMU/ReleasesRepositorio](https://github.com/SSScriptMU/ReleasesRepositorio)<br>
+3. ⬆️ Pushed undefined commit(s) to [SSScriptMU/ReleasesRepositorio](https://github.com/SSScriptMU/ReleasesRepositorio)<br>
+4. ⬆️ Pushed undefined commit(s) to [SSScriptMU/SSScriptMU](https://github.com/SSScriptMU/SSScriptMU)<br>
+5. ⬆️ Pushed undefined commit(s) to [SSScriptMU/SSScriptMU](https://github.com/SSScriptMU/SSScriptMU)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ### ⌨️ Arsenal Tecnológico
